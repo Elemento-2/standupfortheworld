@@ -19,7 +19,7 @@ label start:
     scene black
     play sound "audio/layerexp1.mp3" loop
     scene bg club
-    
+    #club name is laugh goblins
     # This shows a character sprite. A placeholder is used, but you can
     # replace it by adding a file named "eileen happy.png" to the images
     # directory.
@@ -27,6 +27,7 @@ label start:
     show MC neutral with dissolve
 
     # These display lines of dialogue.
+    M "Hello dear laugh goblins"
     M "You guys know what the difference between a bodybuilder and a gay dude is? "
     M " Both get their ass squeezed by other dudes"
     M "only the bodybuilder feels pain cause of the needle holes"
