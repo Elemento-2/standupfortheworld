@@ -28,6 +28,7 @@ label start:
 
     # These display lines of dialogue.
     M "Hello dear laugh goblins"
+    M "I wanna start by asking you a question"
     M "You guys know what the difference between a bodybuilder and a gay dude is? "
     M " Both get their ass squeezed by other dudes"
     M "only the bodybuilder feels pain cause of the needle holes"
